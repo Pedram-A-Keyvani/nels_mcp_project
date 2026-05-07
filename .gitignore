@@ -1,0 +1,12 @@
+# dotenv files
+.env
+
+# Build results
+bin/
+obj/
+
+# Click-Once directory
+publish/
+
+# VS Code files for those working on multiple tools
+.vscode/
